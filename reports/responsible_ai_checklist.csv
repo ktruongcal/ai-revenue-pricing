@@ -1,0 +1,7 @@
+check,status,detail
+Source data validation,passed,"All input rows passed dedup, null-fill, outlier-flagging, and revenue math validation before commentary."
+Numerical grounding,enforced by design,The summary template only references pre-computed facts. Free-text generation cannot introduce new numbers.
+Human review gate,required,Output is marked DRAFT. FP&A approval required before distribution to executives or external audiences.
+Documented limitations,included,"Summary footer lists known assumptions, elasticity caveats, and forecast bias considerations."
+No PII or confidential references,passed,"Synthetic data only; no real customer, employee, or transaction identifiers present."
+Auditability,passed,Every figure in the summary can be traced back to its source row via segment / quarter aggregation.

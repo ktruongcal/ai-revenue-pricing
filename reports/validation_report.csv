@@ -1,0 +1,6 @@
+check,result
+duplicate_rows_dropped,8
+null_asp_filled_from_revenue,19
+outlier_discounts_flagged,39
+revenue_math_validated_pass,1800
+revenue_math_validated_fail,0
